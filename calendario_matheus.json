@@ -1,0 +1,49 @@
+{
+    "faculdade": {
+        "universidade": "ESAMC Santos",
+        "curso": "Rela\u00e7\u00f5es Internacionais",
+        "grade_horaria": {
+            "Monday": [
+                "An\u00e1lise da pol\u00edtica externa",
+                "Com\u00e9rcio Exterior"
+            ],
+            "Tuesday": [
+                "Seguran\u00e7a Internacional"
+            ],
+            "Wednesday": [
+                "Marketing IV",
+                "Microeconomia (Gravada)"
+            ],
+            "Thursday": [
+                "An\u00e1lise de conjuntura econ\u00f4mica"
+            ],
+            "Friday": [
+                "Diplomacia e negocia\u00e7\u00e3o internacional (Gravada)"
+            ]
+        },
+        "calendario_provas": {
+            "P1_inicio": "2026-04-06",
+            "P2_inicio": "2026-06-01",
+            "Sub_inicio": "2026-06-15",
+            "Exame_inicio": "2026-06-22"
+        }
+    },
+    "triathlon": {
+        "proxima_competicao": "2026-03-08",
+        "nome_evento": "Triathlon Internacional de Santos",
+        "planilha_semanal": {
+            "Monday": "Corrida",
+            "Tuesday": "Ciclismo",
+            "Wednesday": "Corrida (Treino Presencial)",
+            "Thursday": "Ciclismo",
+            "Friday": "Corrida",
+            "Saturday": "Longo de Ciclismo",
+            "Sunday": "Longo de Corrida ou Prova"
+        }
+    },
+    "estatisticas": {
+        "treinos_feitos": 44,
+        "meta_treinos": 270
+    },
+    "resultados": []
+}
